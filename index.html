@@ -1,0 +1,1499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deto.com</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Permanent+Marker&family=Yesteryear&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Audiowide&family=Permanent+Marker&family=Yesteryear&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Audiowide&family=Cookie&family=Permanent+Marker&family=Yesteryear&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anta&family=Permanent+Marker&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Audiowide&family=Cookie&family=Modak&family=Pacifico&family=Permanent+Marker&family=Yesteryear&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Audiowide&family=Cookie&family=Dr+Sugiyama&family=Leckerli+One&family=Modak&family=Pacifico&family=Permanent+Marker&family=Yesteryear&display=swap" rel="stylesheet">
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: "Anta", sans-serif;
+            width: max-content;
+            height:max-content;
+            font-weight: 400;
+            color:white;
+        }
+        .container{
+            width:1500px;
+            height: 100vh;
+            position: relative;
+            background-color:#785aa5;
+            border-bottom-right-radius:100px;
+        }
+        .head{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            width:fit-content;
+            height:fit-content;
+            
+        }
+        .head_1{
+            display:grid;
+            grid-template-columns:repeat(4,auto);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .logo{
+            padding:none;
+        }
+        .title h1{
+            text-align: center;
+            padding: 10px;
+        }
+        .cursor h1{
+            font-size: 40px;
+            padding: 10px;
+        }
+        .search{
+            width: fit-content;
+            height: fit-content;
+            padding: 10px;
+            
+            
+        }
+        .search button{
+            border-radius: 20px;
+            padding: 5px;
+            display: flex;
+            align-items: center;
+            
+        }
+        .search svg{
+            color: white;
+        }
+        button{
+            font-family: "Anta", sans-serif;
+            padding: 5px;
+            border: none;
+            border-radius: 20px;
+            background-color: #66a659;
+            color: white;
+        }
+        .menu{
+            width: 100%;
+            display: grid;
+            grid-template-columns: repeat(6,1fr);
+            margin:auto;
+            gap: auto;
+        }
+        .menu button{
+            width: auto;
+            height: auto;
+        }
+        .body{
+            width: 100%;
+            height: 80vh;
+            padding:50px;
+            display: grid;
+            grid-template-columns: 1fr 10fr;
+
+        }
+        .fixed{
+            position: relative;
+            top:75%;
+        }
+        .fixed i{
+            display: block;
+            font-size: 40px;
+            padding: 10px;
+            cursor: pointer;
+        }
+        .content{
+            width: fit-content;
+            display: grid;
+            grid-template-rows:repeat(4,1fr);
+            padding:50px;
+            background-image:url("22.jpg"); ;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center center;
+            border-radius: 30px;
+        }
+        .container_2{
+            width: fit-content;
+            height: fit-content;
+            margin: 90px;
+            display: flex;
+            flex-direction: row;
+            gap: 60px;
+            
+        }
+        .badge{
+            max-width: 400px;
+            min-height: max-content;
+            background-color:#785aa5;
+            border-radius: 20px;
+            padding: 20px;
+            display:flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            position: relative;
+        }
+        .badge h2{
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+        }
+        .badge p{
+            text-align: center;
+            padding: 10px;
+            font-size: 20px;
+        }
+        #floating_1{
+            position:absolute;
+            top:-50px;
+            right:-20px;
+            padding: 10px;
+            border-radius: 60px;
+            font-size:60px;
+            
+        }
+        #floating_2{
+            position:absolute;
+            top:-50px;
+            right:-20px;
+            padding: 10px;
+            border-radius: 60px;
+            font-size:60px;
+        }
+        #floating_3{
+            position:absolute;
+            top:-50px;
+            right:-20px;
+            padding: 10px;
+            border-radius: 60px;
+            font-size:60px;
+        }
+        .container_3{
+            max-width:1500px;
+            max-height:fit-content;
+            gap:none;
+            display: flex;
+            align-items: center;
+            flex-direction: row;
+            padding-left:100px;    
+        }
+        .dark_mode{
+            max-width:80%;
+            max-height:fit-content;
+            display: grid;
+            grid-template-rows: repeat(4,1fr);
+            background-color: #785aa5;
+            padding: 30px;
+            border-radius: 20px;
+            align-items: center;
+        }
+        .dark_mode .a{
+            width:100%;
+            min-height: fit-content;
+            padding: 10px;
+            display: grid;
+            grid-template-columns:2fr 0.01fr;
+            
+        }
+        .dark_mode .a h2{
+            color:#785aa5 ;
+        }
+        .light_mode{
+            max-width:130%;
+            max-height:fit-content;
+            background-color: #a182cf;
+            padding:50px;
+            display: grid;
+            grid-template-rows:repeat(4,1fr);
+            text-align:left;
+        }
+        .container_4{
+            max-width:fit-content;
+            height:fit-content;
+            padding-top: 40px;
+        }
+        #head___{
+            display:grid;
+            grid-template-rows: repeat(2,1fr);
+            gap: 20px;
+        }
+        .head___1{
+            color: #785aa5;
+            text-align: center;
+            display: grid;
+            grid-template-rows: repeat(2,1fr);
+        }
+        #title_12{
+            color: black;
+            text-align: center;
+        }
+        #head___2{
+            display:flex;
+            justify-content: center;
+        }
+        #head___2 button{
+            width: fit-content;
+            height: fit-content;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+        .main_bt{
+            width: fit-content;
+            height: fit-content;
+            padding: 10px;
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+        }
+        .package_1{
+            background-color: #6ae0f2;
+            display: grid;
+            grid-template-rows: 1fr 0.3fr;
+            border-radius: 20px;
+            margin: 30px;
+            
+        }
+        .package_1 .top {
+            height: 300px;
+            background: url('Package_anna.webp');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center center;
+            border-top-left-radius: 20px;
+            border-top-right-radius: 20px;
+            position: relative;
+            overflow: hidden;
+            
+        }
+        #pos_1{
+            position: absolute;
+            left:10%;
+            top: 10%;
+        }
+        #pos_2{
+            position: absolute;
+            padding: 40px 40px 30px 20px;
+            right: -30px;
+            top: -20px;
+            border-radius: 150px;
+        }
+        .bottom{
+            padding: 20px;
+            text-align: center;
+        }
+        .bottom p{
+            color: #785aa5;
+        }
+        .bottom h2{
+            color: black;
+        }
+        .package_2{
+            background-color: #6ae0f2;
+            display: grid;
+            grid-template-rows: 1fr 0.3fr;
+            border-radius: 20px;
+            margin: 30px;
+        }
+        .package_2 .top {
+            height: 300px;
+            background:url('Package_Bannari.jpeg');
+            background-repeat: no-repeat;
+            background-size: fit;
+            background-position: center center;
+            border-top-left-radius: 20px;
+            border-top-right-radius: 20px;
+            background-color: aliceblue;
+            position: relative;
+            overflow: hidden;
+        }
+        #pos_3{
+            position: absolute;
+            left:10%;
+            top: 10%;
+        }
+        #pos_4{
+            position: absolute;
+            padding: 40px 40px 30px 20px;
+            right: -30px;
+            top: -20px;
+            border-radius: 150px;
+        }
+        .bottom{
+            padding: 20px;
+            text-align: center;
+        }
+        .bottom p{
+            color: #785aa5;
+        }
+        .bottom h2{
+            color: black;
+        }
+        .package_3{
+            background-color: #6ae0f2;
+            display: grid;
+            grid-template-rows: 1fr 0.3fr;
+            border-radius: 20px;
+            margin: 30px;
+        }
+        .package_3 .top {
+            height: 300px;
+            background:url(Package_GCT.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center center;
+            border-top-left-radius: 20px;
+            border-top-right-radius: 20px;
+            position: relative;
+            overflow: hidden;
+            
+        }
+        #pos_5{
+            position: absolute;
+            left:10%;
+            top: 10%;
+        }
+        #pos_6{
+            position: absolute;
+            padding: 40px 40px 30px 20px;
+            right: -30px;
+            top: -20px;
+            border-radius: 150px;
+        }
+        .bottom{
+            padding: 20px;
+            text-align: center;
+        }
+        .bottom p{
+            color: #785aa5;
+        }
+        .bottom h2{
+            color: black;
+        }
+        .package_4{
+            background-color: #6ae0f2;
+            display: grid;
+            grid-template-rows: 1fr 0.3fr;
+            border-radius: 20px;
+            margin: 30px;
+        }
+        .package_4 .top {
+            height: 300px;
+            background:url('Package_CIT.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center center;
+            border-top-left-radius: 20px;
+            border-top-right-radius: 20px;
+            position: relative;
+            overflow: hidden;
+            
+        }
+        #pos_7{
+            position: absolute;
+            left:10%;
+            top: 10%;
+        }
+        #pos_8{
+            position: absolute;
+            padding: 40px 40px 30px 20px;
+            right: -30px;
+            top: -20px;
+            border-radius: 150px;
+        }
+        .bottom{
+            padding: 20px;
+            text-align: center;
+        }
+        .bottom p{
+            color: #785aa5;
+        }
+        .bottom h2{
+            color: black;
+        }
+        .package_5{
+            background-color: #6ae0f2;
+            display: grid;
+            grid-template-rows: 1fr 0.3fr;
+            border-radius: 20px;
+            margin: 30px;
+        }
+        .package_5 .top {
+            height: 300px;
+            background:url('Package_Kongu.jpeg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center center;
+            border-top-left-radius: 20px;
+            border-top-right-radius: 20px;
+            position: relative;
+            overflow: hidden;
+            
+        }
+        #pos_9{
+            position: absolute;
+            left:10%;
+            top: 10%;
+        }
+        #pos_10{
+            position: absolute;
+            padding: 40px 40px 30px 20px;
+            right: -30px;
+            top: -20px;
+            border-radius: 150px;
+        }
+        .bottom{
+            padding: 20px;
+            text-align: center;
+        }
+        .bottom p{
+            color: #785aa5;
+        }
+        .bottom h2{
+            color: black;
+        }
+        .package_6{
+            background-color: #6ae0f2;
+            display: grid;
+            grid-template-rows: 1fr 0.3fr;
+            border-radius: 20px;
+            margin: 30px;
+        }
+        .package_6 .top {
+            height: 300px;
+            background:url('Package_Thiaga.jpeg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center center;
+            border-top-left-radius: 20px;
+            border-top-right-radius: 20px;
+            position: relative;
+            overflow: hidden;
+            
+        }
+        #pos_11{
+            position: absolute;
+            left:10%;
+            top: 10%;
+        }
+        #pos_12{
+            position: absolute;
+            padding: 40px 40px 30px 20px;
+            right: -30px;
+            top: -20px;
+            border-radius: 150px;
+        }
+        .bottom{
+            padding: 20px;
+            text-align: center;
+        }
+        .bottom p{
+            color: #785aa5;
+        }
+        .bottom h2{
+            color: black;
+        }
+        .container_5{
+            width:1500px;
+            height: fit-content;
+            padding:50px;
+            background-color: #785aa5;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+            border-radius: 200px;
+            position: relative;
+            left: -100px;
+        }
+        .value_1{
+            width: fit-content;
+            height: fit-content;
+            text-align: center;
+            display: grid;
+            grid-template-rows: repeat(2,1fr);
+            gap: 10px;
+        }
+        .container_6{
+            width:1500px;
+            height: fit-content;
+            padding-top: 150px;
+            display:flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+            position: relative;
+            text-align: center;
+        }
+        #profile_1{
+            width: 340px;
+            height: 340px;
+            background-color: #c5a8f0;
+            color: black;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            border-radius: 30px;
+            gap: 20px;
+        }
+        .t_1{
+            height: 100px;
+            padding: 20px;
+        }
+        .t_1 img{
+            border-radius: 200px;
+            position: relative;
+            top: -100px;
+            object-fit: cover;
+        }
+        .b_1{
+            width: fit-content;
+            height: fit-content;
+            font-size: 18px;
+            padding: 20px;
+            display:flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .b_1 .details_1{
+            display: flex;
+            flex-direction: column;
+            font-size: 18px;
+            font-family: "Agbalumo", system-ui;
+        }
+        .b_1 .social_media_1{
+            padding-top:20px ;
+            font-size: 30px;
+        }
+        #profile_2{
+            width: 340px;
+            height: 340px;
+            background-color: #c5a8f0;
+            color: black;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            border-radius: 30px;
+            gap: 20px;
+        }
+        .t_2{
+            height: 100px;
+            padding: 20px;
+        }
+        .t_2 img{
+            border-radius: 200px;
+            position: relative;
+            top: -100px;
+            object-fit: cover;
+        }
+        .b_2{
+            width: fit-content;
+            height: fit-content;
+            font-size: 18px;
+            padding: 20px;
+            display:flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .b_2 .details_2{
+            display: flex;
+            flex-direction: column;
+            font-size: 15px;
+            font-family: "Agbalumo", system-ui;
+        }
+        .b_2 .social_media_2{
+            padding-top:20px ;
+            font-size: 30px;
+        }
+        #profile_3{
+            width: 340px;
+            height: 340px;
+            background-color: #c5a8f0;
+            color: black;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            border-radius: 30px;
+            gap: 20px;
+        }
+        .t_3{
+            height: 100px;
+            padding: 20px;
+        }
+        .t_3 img{
+            border-radius: 200px;
+            position: relative;
+            top: -100px;
+            object-fit: cover;
+        }
+        .b_3{
+            width: fit-content;
+            height: fit-content;
+            font-size: 18px;
+            padding: 20px;
+            display:flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .b_3 .details_3{
+            display: flex;
+            flex-direction: column;
+            font-size: 18px;
+            font-family: "Agbalumo", system-ui;
+        }
+        .b_3 .details_3 h3{
+            font-size: 16px;
+        }
+
+        .b_3 .social_media_3{
+            padding-top:20px ;
+            font-size: 30px;
+        }
+        #profile_4{
+            width: 340px;
+            height: 340px;
+            background-color: #c5a8f0;
+            color: black;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            border-radius: 30px;
+            gap: 20px;
+        }
+        .t_4{
+            height: 100px;
+            padding: 20px;
+        }
+        .t_4 img{
+            border-radius: 200px;
+            position: relative;
+            top: -100px;
+            object-fit: cover;
+        }
+        .b_4{
+            width: fit-content;
+            height: fit-content;
+            font-size: 18px;
+            padding: 20px;
+            display:flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .b_4 .details_4{
+            display: flex;
+            flex-direction: column;
+            font-size: 15px;
+            font-family: "Agbalumo", system-ui;
+        }
+        .b_4 .social_media_4{
+            padding-top:20px ;
+            font-size: 30px;
+        }
+        .container_7{
+            width:1500px;
+            height: fit-content;
+            position: relative;
+            display: flex;
+            flex-direction: row;
+            justify-content: right;
+            align-items: center;
+            padding: 50px;
+        }
+        .right_1{
+            width:1000px;
+            height: 600px;
+            background-color: #d6c6ee;
+            position: relative;
+            right: 0;
+            display:flex;
+            flex-direction:column;
+            justify-content: space-around;
+            text-align:left;
+            padding: 30px;
+            padding-left: 30%;
+            z-index: 1;
+            border-top-left-radius: 500px;
+            border-bottom-left-radius: 500px;
+            text-align: justify;
+        }
+        .right_1 h5{
+            color: #785aa5;
+        }
+        .right_1 .e{
+            color: black;
+        }
+        .left_1{
+            width:700px;
+            height: 400px;
+            background-color: #785aa5;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            padding: 50px;
+            text-align: center;
+            position: absolute;
+            left: 100px;
+            z-index: 2;
+            border-radius: 50px;
+        }
+        .quote p{
+            font-size: 20px;
+        }
+        .aut{
+            width: 100%;
+            height: fit-content;
+            display:flex;
+            font-size: 30px;
+            flex-direction:row;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            
+        }
+        .aut .photo img{
+            width: 100px;
+            height: 100px;
+            border-radius: 100px;
+            text-align: center;
+        }
+        .hang {
+            position: absolute;
+            right:-15px;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            font-size: 30px;
+        }
+        .container_8{
+            width:1500px;
+            height:fit-content;
+            padding: 10px;
+            gap: 20px;
+            box-sizing: border-box;
+            position:relative;
+        }
+        .title_81{
+            display: flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items: center;
+            padding: 0px 20px 20px 20px;
+            gap: 10px;
+        }
+        .title_81 div h4{
+            color: #785aa5;
+            font-size: 20px;
+        }
+        .title_81 div h1{
+            color: black;
+        }
+        .course_81{
+            display: grid;
+            grid-template-columns: 1fr;
+            gap:70px;
+            color: black;
+        }
+        .course_81 .Batch_81{
+            width: 1500px;
+            height: 250px;
+            background-color: #dfd0f6;
+            display:flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            align-items: center;
+            gap: 20px;
+            border-radius: 50px;
+            position: relative;
+            overflow: hidden;
+        }
+        .Batch_81 .grid_1 img{
+            width: 350px;
+            height: 300px;
+            border-radius: 30px;
+            object-fit: fill;
+            
+        }
+        .grid_2{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .grid_3{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .grid_3 div p{
+            color: #7543c0;
+        }
+        .grid_4{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .grid_4 div p{
+            color: #7543c0;
+        }
+        .grid_5{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .grid_5 div p{
+            color: #7543c0;
+        }
+        .grid_6 button{
+            position: absolute;
+            top: 50px;
+            right: -50px;
+            font-size: 30px;
+            padding: 50px;
+            border-radius: 100px;
+            background-color: #7543c0;
+        }
+        .container_9{
+            width: 1500px;
+            height: 500px;
+            display:flex;
+            flex-direction: row;
+            justify-content: left;
+            align-items: center;
+            padding: 50px 50px 50px 0px;
+            margin: 50px 50px 50px 0px;
+        }
+        .container_9 .left_917{
+            width:1100px;
+            height: 500px;
+            background-color: #b192e1;
+            display: flex;
+            flex-direction: column;
+            justify-content:space-evenly;
+            gap: 20px;
+            padding: 30px 200px 30px 100px;
+            border-top-right-radius:800px;
+            border-bottom-right-radius:800px;
+        }
+        .left_917 .section_1{
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            gap: 20px;
+        }
+        .left_917 .section_1 h4{
+            color: #7543c0;
+        }
+        .left_917 .section_1 h1{
+            color: black;
+        }
+        .left_917 .section_2{
+            width: 80%;
+            text-align: justify;
+        }
+        .left_917 .section_3{
+            width: 80%;
+            height: 100px;
+            background-color: white;
+            color: black;
+            display: grid;
+            grid-template-columns: 1fr 10fr 1fr;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+        .section_3 .grid_91 button{
+            height:100px;
+            width: 100px;
+            font-size: 20px;
+            text-align:right;
+            position: relative;
+            left: -35px;
+            border-radius: 60px;
+            padding:10px;
+        }
+        .section_3 .grid_92{
+            display:flex;
+            flex-direction:column;
+            justify-content: center;
+            align-items:center;
+        }
+        .section_3 .grid_921{
+            display:flex;
+            flex-direction: row;
+        }
+        .section_3 .grid_921 .date{
+            color: #f43c17;
+        }
+        .section_3 .grid_922{
+            display:flex;
+            flex-direction: row;
+        }
+        .section_3 .grid_922 .off{
+            color: #f43c17;
+        }
+        .section_3 .grid_93{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .section_3 .grid_93 i{
+            font-size: 50px;
+            color: #66a659;
+            text-align: center;
+        }
+        .right_910{
+            width: 500px;
+            height: 400px;
+            background-color: #7543c0;
+            padding: 50px;
+            border-radius: 30px;
+            position: absolute;
+            right: 100px;
+            text-align: center;
+        }
+        .right_910 .input_1{
+            width: 300px;
+            height: 30px;
+            padding: 20px;
+            border-radius: 20px;
+            font-size: 15px;
+
+        }
+        .right_910 .Message_area{
+            width: 300px;
+            height:100px;
+            border-radius: 20px;
+            padding: 20px;
+            font-size: 18px;
+        }
+        .right_910 button{
+            padding: 20px;
+            border-radius: 30px;
+        }
+        .container_10{
+            width:1500px;
+            height:300px;
+            background-color:#7543c0;
+            color: white;
+            display: grid;
+            grid-template-rows: 0.5fr 1fr 1fr 1fr;
+            gap: 10px;
+            text-align: center;
+            font-size: 18px;
+            padding: 50px;
+            border-top-left-radius:500px;
+            border-top-right-radius:500px;
+        }
+        .container_10 .w_1{
+            font-size: 15px;
+            color: white;
+        }
+        .container_10 .w_2 img{
+            width: 100px;
+            height: 100px;
+            object-fit:fill;
+            border-radius: 500px;
+        }
+        .container_10 .w_3{
+            color: white;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            font-size:15px;
+        }
+        .container_10 .w_3 #cyber{
+            font-family: "Dr Sugiyama", cursive;
+            font-size: 30px;
+            color:gold;
+        }
+        .container_10 .w_4{
+            font-size: 30px;
+            color: white;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="head">
+                <div class="head_1">
+                    <div class="logo">
+                        <img src="ktc_logo-removebg-preview.png" alt="Sorry not responding" height="150px" width="150px">
+                    </div>
+                    <div class="title">
+                        <h1>Kalam Tuition Centre</h1>
+                    </div>
+                    <div class="cursor">
+                        <h1>|</h1>
+                    </div>
+                    <div class="search">
+                        <button>Type Something To Search <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"/></svg></button>
+                    </div>
+                </div>
+                <div class="head_1">
+                    <div class="menu">
+                        <button onclick="location.href='home.html'">Home</button>
+                        <button onclick="location.href='Management.html'">Management</button>
+                        <button onclick="location.href='Courses.html'">Courses</button>
+                        <button onclick="location.href='Team.html'">Team</button>
+                        <button onclick="location.href='Help&Services.html'">Help&Services</button>
+                        <button onclick="location.href='Login/Register.html'">Login/Register</button>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <div class="body">
+            <div class="fixed">
+                <i class="fa-regular fa-circle-left"></i>
+                <i class="fa-regular fa-circle-right"></i>
+            </div>
+            <div class="content">
+                <div>
+                    <button>Our Courses</button>
+                </div>
+                <div class="proverb">
+                    <h1>Focus On Improving,</h1>
+                    <h1>Not On Proving....</h1>
+                </div>
+                <div class="description">
+                    <p>We are here to support you,not dump you.Not everyone has an equal talent,but everyone has an equal oppurtunities to develop your talent</p>
+                </div>
+                <div class="trial">
+                    <button>Request Demo</button>
+                    <button><img src="play-button.png" alt="Sorry Not Responding" width="20px" height="20px"></button><a href="#" >What's Scholar</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container_2">
+        <div class="badge">
+            <h2>Online Courses</h2>
+            <p>You can learn through online with us for any doubt please contact us</p>
+            <button >Read more</button>
+            <button id="floating_1"><i class="fa-solid fa-chalkboard-user"></i></button>
+        </div>
+        
+        <div class="badge">
+            <h2>Short Courses</h2>
+            <p>Crash courses are available for the current higher secondary students to crash NEET/JEE,you can learn through online and offline </p>
+            <button>Read more</button>
+            <button id="floating_2"><i class="fa-solid fa-book-open"></i></button>
+        </div>
+        <div class="badge">
+            <h2>Web Experts</h2>
+            <p>We are offering you to connect to our experts for 24/7 incase if you need!</p>
+            <button>Read more</button>
+            <button id="floating_3"><i class="fa-solid fa-graduation-cap"></i></button>
+        </div>
+    </div>
+    <div class="container_3">
+        <div class="dark_mode">
+            <button onclick="" class="a">
+                <h3>Where shall we begin?</h3>
+                <i class="fa-solid fa-circle-plus"></i>
+            </button>
+            <button onclick="" class="a">
+                <h3>How do we work together?</h3>
+                <i class="fa-solid fa-circle-plus"></i>
+            </button>
+            <button onclick="" class="a">
+                <h2>Why KTC is the best?</h2>
+                <i class="fa-solid fa-circle-minus"></i>
+                <p>We have more 10+ staffs for 2 branches in Bhavani and Komarapalayam.And our senior staffs have more than 25 years of experience and our junior staffs have minimum 2 years of experience in teaching,of course we select freshers for us....</p>
+            </button>
+            <button onclick="" class="a">
+                <h3>Do we get the best support?</h3>
+                <i class="fa-solid fa-circle-plus"></i>
+            </button>
+        </div>
+        <div class="light_mode">
+            <div>
+                <h2>About us</h2>
+            </div>
+            <div>
+                <h1>Why make us the best Academy online?</h1>
+            </div>
+            <div>
+                <p>Many IIT Professors are tie-up with us to offer the students a better and conceptual education to make our INDIA proud!</p>
+            </div>
+            <div>
+                <button>Discover More <i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+        </div>
+    </div>
+    <div class="container_4">
+        <div id="head___">
+            <div class="head___1">
+                <div><h3 id="title_1">Latest Courses</h3></div>
+                <div><h1 id="title_12">Latest Courses</h1></div>
+            </div>
+            <div id="head___2">
+                <button>
+                    <p>Show All</p>
+                    <p>Web Design</p>
+                    <p>Development</p>
+                    <p>Wordpress</p>
+                </button>
+            </div>
+        </div>
+        <div class="main_bt">
+            <div class="package_1">
+                <div class="top">
+                    <button id="pos_1">Hackathon</button>
+                    <button id="pos_2">FREE!!!</button>
+                </div>
+                <div class="bottom">
+                    <p>2 Weeks</p>
+                    <h2>Hackathon Workshop</h2>
+                </div>
+            </div>
+            <div class="package_2">
+                <div class="top">
+                    <button id="pos_3">Python Basics</button>
+                    <button id="pos_4">FREE!!!</button>
+                </div>
+                <div class="bottom">
+                    <p>4 Weeks</p>
+                    <h2>Python Programming Language</h2>
+                </div>
+            </div>
+            <div class="package_3">
+                <div class="top">
+                    <button id="pos_5">Environmental Ethics</button>
+                    <button id="pos_6">FREE!!!</button>
+                </div>
+                <div class="bottom">
+                    <p>2 Days [24/7]</p>
+                    <h2>Practical Learning</h2>
+                </div>
+            </div>
+            <div class="package_4">
+                <div class="top">
+                    <button id="pos_7">Java Full Stack Development</button>
+                    <button id="pos_8">FREE!!!</button>
+                </div>
+                <div class="bottom">
+                    <p>6 Months</p>
+                    <h2>Java Full Web and App Development</h2>
+                </div>
+            </div>
+            <div class="package_5">
+                <div class="top">
+                    <button id="pos_9">Marketting</button>
+                    <button id="pos_10">FREE!!!</button>
+                </div>
+                <div class="bottom">
+                    <p>2 Days</p>
+                    <h2>Marketting Ethics</h2>
+                </div>
+            </div>
+            <div class="package_6">
+                <div class="top">
+                    <button id="pos_11">ASPEN</button>
+                    <button id="pos_12">FREE!!!</button>
+                </div>
+                <div class="bottom">
+                    <p>4 Weeks</p>
+                    <h2>ASPEN Workshop</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container_5">
+        <div class="value_1">
+            <div><h1>150<i class="fa-solid fa-circle-plus"></i></h1></div>
+            <div><p>Happy Students</p></div>
+        </div>
+        <div class="value_1">
+            <div><h1>804<i class="fa-solid fa-circle-plus"></i></h1></div>
+            <div><p>Course Hours</p></div>
+        </div>
+        <div class="value_1">
+            <div><h1>50<i class="fa-solid fa-circle-plus"></i></h1></div>
+            <div><p>Employed Students</p></div>
+        </div>
+        <div class="value_1">
+            <div><h1>15<i class="fa-solid fa-circle-plus"></i></h1></div>
+            <div><p>Yours Experience</p></div>
+        </div>
+    </div>
+    <div class="container_6">
+        <div id="profile_1">
+            <div class="t_1">
+                <img src="tarun_1.jpg" alt="Sorry it is not responding" width="200px" height="200px">
+            </div>
+            <div class="b_1">
+                <div class="dept_1">
+                    <p>Chemistry Mentor</p>
+                </div>
+                <div class="details_1">
+                    <div><h2>TARUN NANDHAKUMAR</h2></div>
+                    <div><h3>FOUNDER</h3></div>
+                </div>
+                <div class="social_media_1">
+                    <i class="fa-brands fa-square-instagram"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-linkedin"></i>
+                </div>
+            </div>
+        </div>
+        <div id="profile_2">
+            <div class="t_2">
+                <img src="karthikeyan.jpg" alt="Sorry it is not responding" width="200px" height="200px">
+            </div>
+            <div class="b_2">
+                <div class="dept_2">
+                    <p>Commerce & Accountancy Mentor</p>
+                </div>
+                <div class="details_2">
+                    <div><h2>KARTHIKEYAN SRINIVASAN</h2></div>
+                    <div><h3>CHIEF MENTOR</h3></div>
+                </div>
+                <div class="social_media_2">
+                    <i class="fa-brands fa-square-instagram"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-linkedin"></i>
+                </div>
+            </div>
+        </div>
+        <div id="profile_3">
+            <div class="t_3">
+                <img src="kishore_1.jpg" alt="Sorry it is not responding" width="200px" height="200px">
+            </div>
+            <div class="b_3">
+                <div class="dept_3">
+                    <p>Botany Mentor</p>
+                </div>
+                <div class="details_3">
+                    <div><h2>KISHORE SHENRAYAN</h2></div>
+                    <div><h3>HEAD OF THE STAFF ASSOCIATION</h3></div>
+                </div>
+                <div class="social_media_3">
+                    <i class="fa-brands fa-square-instagram"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-linkedin"></i>
+                </div>
+            </div>
+        </div>
+        <div id="profile_4">
+            <div class="t_4">
+                <img src="kiruba_1.jpg" alt="Sorry it is not responding" width="200px" height="200px">
+            </div>
+            <div class="b_4">
+                <div class="dept_4">
+                    <p>Discipline Committee Head</p>
+                </div>
+                <div class="details_4">
+                    <div><h2>KIRUBAKARAN SRINIVASAN</h2></div>
+                    <div><h3>CHIEF EXECUTIVE OFFICER</h3></div>
+                </div>
+                <div class="social_media_4">
+                    <i class="fa-brands fa-square-instagram"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-linkedin"></i>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <div class="container_7">
+        <div class="left_1">
+            <div class="quote">
+                <p>"Dream is not what you see in sleep,it is the thing which doesn't let you sleep"</p>
+            </div>
+            <div class="hang">
+                <i class="fa-solid fa-circle-arrow-left"></i>
+                <i class="fa-solid fa-circle-arrow-right"></i>
+            </div>
+            <div class="aut">
+                <div class="photo">
+                    <img src="Abdul Kalam.webp" alt="Sorry it is not responding...">
+                </div>
+                <div>
+                    <h5>Indian Scientist</h5>
+                    <h3>Dr.APJ Abdul Kalam</h3>
+                </div>
+            </div>
+        </div>
+        <div class="right_1">
+            <div>
+                <h5>TESTIMONIALS</h5>
+            </div>
+            <div class="e">
+                <h1>What They Say About Us?</h1>
+            </div>
+            <div class="e">
+                <p>All birds find shelter during rain,but the Eagle avoids the rain by flying above the clouds.Problems are common,but attitude makes the difference.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container_8">
+        <div class="title_81">
+            <div><h4>Schedule</h4></div>
+            <div><h1>Upcoming Events</h1></div>
+        </div>
+        <div class="course_81">
+            <div class="Batch_81">
+                <div class="grid_1">
+                    <img src="chemistry.jpg" alt="Sorry,the image is not responding">
+                </div>
+                <div class="grid_2">
+                    <div><button>Chemistry Laboratory</button></div>
+                    <div><h2>Classs-12 Experiments Practice</h2></div>
+                </div>
+                <div class="grid_3">
+                    <div><p>Date:-</p></div>
+                    <div><h4>01/10/2025</h4></div>
+                </div>
+                <div class="grid_4">
+                    <div><p>Duration:-</p></div>
+                    <div><h4>12 Hours</h4></div>
+                </div>
+                <div class="grid_5">
+                    <div><p>Price:-</p></div>
+                    <div><h4>₹120/person</h4></div>
+                </div>
+                <div class="grid_6">
+                    <button><i class="fa-solid fa-circle-chevron-right"></i></button>
+                </div>
+            </div>
+            <div class="Batch_81">
+                <div class="grid_1">
+                    <img src="biology.jpg" alt="Sorry,the image is not responding">
+                </div>
+                <div class="grid_2">
+                    <div><button>Biology Laboratory</button></div>
+                    <div><h2>Classs-12 Experiments Practice</h2></div>
+                </div>
+                <div class="grid_3">
+                    <div><p>Date:-</p></div>
+                    <div><h4>10/10/2025</h4></div>
+                </div>
+                <div class="grid_4">
+                    <div><p>Duration:-</p></div>
+                    <div><h4>12 Hours</h4></div>
+                </div>
+                <div class="grid_5">
+                    <div><p>Price:-</p></div>
+                    <div><h4>₹200/person</h4></div>
+                </div>
+                <div class="grid_6">
+                    <button><i class="fa-solid fa-circle-chevron-right"></i></button>
+                </div>
+            </div>
+            <div class="Batch_81">
+                <div class="grid_1">
+                    <img src="physics.webp" alt="Sorry,the image is not responding">
+                </div>
+                <div class="grid_2">
+                    <div><button>Physics Laboratory</button></div>
+                    <div><h2>Classs-12 Experiments Practice</h2></div>
+                </div>
+                <div class="grid_3">
+                    <div><p>Date:-</p></div>
+                    <div><h4>15/10/2025</h4></div>
+                </div>
+                <div class="grid_4">
+                    <div><p>Duration:-</p></div>
+                    <div><h4>12 Hours</h4></div>
+                </div>
+                <div class="grid_5">
+                    <div><p>Price:-</p></div>
+                    <div><h4>₹120/person</h4></div>
+                </div>
+                <div class="grid_6">
+                    <button><i class="fa-solid fa-circle-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container_9">
+        <div class="left_917">
+            <div class="section_1">
+                <div><h4>Contact us</h4></div>
+                <div><h1>Feel Free To Contact At Anytime</h1></div>
+            </div>
+            <div class="section_2">
+                <p>Thank you for choosing Kalam Tuition Centre...We will serve you anytime anywhere the only thing need from you the aggression and passion to learn the new concepts and experience...Be PERSISTANCE...</p>
+            </div>
+            <div class="section_3">
+                <div class="grid_91">
+                    <button>Off<br>50%</button>
+                </div>
+                <div class="grid_92">
+                    <div class="grid_921">
+                        <div>Valide:</div>
+                        <div class="date">12 December 2025</div>
+                    </div>
+                    <div class="grid_922">
+                        <div><h2>Special Offer&nbsp;</h2></div>
+                        <div class="off"><h2>50%&nbsp;</h2></div>
+                        <div><h2> OFF!!!!</h2></div>
+                    </div>
+                </div>
+                <div class="grid_93">
+                    <i class="fa-solid fa-circle-arrow-right"></i>
+                </div>
+            </div>
+        </div>  
+        <div class="right_910">
+            <div>
+                <form action="">
+                    <input type="text" placeholder="Your Name..." name="user_name" class="input_1"><br><br>
+                    <input type="email" placeholder="Your E-Mail.." name="user_e-mail" class="input_1"><br><br>
+                    <textarea name="user_message" class="Message_area" placeholder="Your Doubt..." rows="5" cols="20"></textarea><br><br>
+                    <button type="submit">Send Message Now</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="container_10">
+        <div class="w_1">Copyright <i class="fa-solid fa-copyright"></i> is 2025 Kalam Tuition Centre.All rights reserved.</div>
+        <div class="w_2"><img src="cyber_studioz.jpg" alt="Sorry the image is not responding...."></div>
+        <div class="w_3"><p>Designer:- <p id="cyber">Cyber Studioz</p></p></div>
+        <div class="w_4">
+            <i class="fa-brands fa-square-instagram"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-square-x-twitter"></i>
+            <i class="fa-brands fa-youtube"></i>
+            <i class="fa-brands fa-square-whatsapp"></i>
+        </div>
+    </div>
+</body>
+</html>
